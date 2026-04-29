@@ -2,15 +2,14 @@
 
 ### A GitHub-Profile-Style Portfolio for Data & Visual Analytics
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://dikshantjangra.me)
-[![GitHub](https://img.shields.io/badge/GitHub-DikshantJangra-181717?style=for-the-badge&logo=github)](https://github.com/DikshantJangra)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dikshantjangra/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-350+_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/DikshantJangra)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://rohit-godara.github.io/DVA_Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-rohit--godara-181717?style=for-the-badge&logo=github)](https://github.com/rohit-godara)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rohitgodara1/)
 
 <p align="center">
-  <img src="https://github.com/DikshantJangra.png" width="120" style="border-radius:50%" alt="Dikshant Jangra"/>
+  <img src="https://github.com/rohit-godara.png" width="120" style="border-radius:50%" alt="Rohit Godara"/>
   <br/>
-  <strong>Dikshant Jangra</strong> · CS & AI Major @ Newton School of Technology
+  <strong>Rohit Godara</strong> · Data & Visual Analytics @ Newton School of Technology
 </p>
 
 ---
@@ -87,8 +86,8 @@ src/
 
 ```bash
 # Clone the repo
-git clone https://github.com/DikshantJangra/dvaOrientedPortfolio.git
-cd dvaOrientedPortfolio
+git clone https://github.com/rohit-godara/DVA_Portfolio.git
+cd DVA_Portfolio
 
 # Install dependencies
 npm install
@@ -147,11 +146,12 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  Built with ❤️ by <a href="https://github.com/DikshantJangra"><strong>Dikshant Jangra</strong></a>
+  Built with ❤️ by <a href="https://github.com/rohit-godara"><strong>Rohit Godara</strong></a>
   <br/>
-  <em>CS & AI Major @ Newton School of Technology</em>
+  <em>Data & Visual Analytics @ Newton School of Technology</em>
   <br/><br/>
-  <a href="https://github.com/DikshantJangra/dvaOrientedPortfolio">
-    <img src="https://img.shields.io/github/stars/DikshantJangra/dvaOrientedPortfolio?style=social" alt="Stars"/>
+  <a href="https://github.com/rohit-godara/DVA_Portfolio">
+    <img src="https://img.shields.io/github/stars/rohit-godara/DVA_Portfolio?style=social" alt="Stars"/>
   </a>
 </p>
+# Dva-portfolio
