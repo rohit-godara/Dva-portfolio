@@ -2,16 +2,16 @@ import React from 'react';
 import { VscTools } from "react-icons/vsc";
 
 const skills = [
-  { name: 'Data Visualization', color: '#2ea44f' },
+  { name: 'Python (Pandas, Scikit-learn)', color: '#2ea44f' },
+  { name: 'SQL (MySQL, BigQuery)', color: '#2ea44f' },
   { name: 'Tableau & Power BI', color: '#2ea44f' },
-  { name: 'Looker Studio', color: '#2ea44f' },
-  { name: 'Python (Pandas, NumPy)', color: '#2ea44f' },
-  { name: 'SQL (BigQuery, PostgreSQL)', color: '#2ea44f' },
-  { name: 'Statistical Analysis', color: '#2ea44f' },
-  { name: 'Excel (Advanced Analytics)', color: '#2ea44f' },
-  { name: 'EDA & Pipelines', color: '#2ea44f' },
+  { name: 'Machine Learning', color: '#2ea44f' },
+  { name: 'Exploratory Data Analysis (EDA)', color: '#2ea44f' },
   { name: 'Data Storytelling', color: '#2ea44f' },
-  { name: 'React & Frontend', color: '#2ea44f' },
+  { name: 'Excel (Advanced)', color: '#2ea44f' },
+  { name: 'JavaScript / HTML / CSS', color: '#2ea44f' },
+  { name: 'Java / C++', color: '#2ea44f' },
+  { name: 'Statistical Analysis', color: '#2ea44f' },
 ];
 
 export default function TechStack() {

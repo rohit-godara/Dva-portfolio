@@ -10,18 +10,18 @@ export default function ReadmeCard() {
       </h2>
       <div className="readme-card">
         <h3 style={{ display: 'flex', alignItems: 'center' }}>
-          Hi there <HiHand style={{ marginLeft: '8px', marginRight: '8px', color: '#ffcc33' }} /> I'm Dikshant Jangra
+          Hi there <HiHand style={{ marginLeft: '8px', marginRight: '8px', color: '#ffcc33' }} /> I'm Rohit Kumar
         </h3>
-        <p><strong>Data Visualization Analyst & Full-Stack Developer</strong></p>
+        <p><strong>Data Visualization & Analytics Enthusiast</strong></p>
         <ul>
-          <li>Passionate about transforming complex datasets into clear, actionable visual stories.</li>
-          <li>Expertise in <strong>Tableau</strong>, <strong>Power BI</strong>, and <strong>D3.js</strong> for interactive storytelling.</li>
-          <li>Advanced <strong>SQL</strong> and <strong>Python</strong> skills for data engineering and insight generation.</li>
-          <li>Focusing on <strong>Data-Driven Decision Making</strong> and <strong>Accessibility-First Visualization</strong>.</li>
-          <li>Open to roles in: <strong>Data Analyst</strong> · <strong>BI Developer</strong> · <strong>Data Scientist</strong> · <strong>Visualization Specialist</strong></li>
+          <li>Hands-on experience in building interactive dashboards using <strong>Tableau</strong> and <strong>Google Sheets</strong>.</li>
+          <li>Skilled in <strong>data cleaning</strong>, <strong>exploratory data analysis (EDA)</strong>, and transforming raw data into actionable insights.</li>
+          <li>Passionate about solving business problems through <strong>data-driven storytelling</strong> and visualization.</li>
+          <li>Student at <strong>Newton School of Technology</strong>.</li>
+          <li><strong>Extra-Curricular Activities:</strong> Scout and Guide Cadet | State level Kho-Kho player.</li>
         </ul>
         <blockquote>
-          "Data without visualization is just noise."
+          "Turning data into insights, and insights into action."
         </blockquote>
       </div>
     </div>

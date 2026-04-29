@@ -27,6 +27,8 @@
   border-radius: 50%;
   border: 2px solid var(--border);
   display: block;
+  object-fit: cover;
+  object-position: center top;
   transition: box-shadow 0.4s ease;
   animation: glowPulse 4s ease-in-out infinite;
 }

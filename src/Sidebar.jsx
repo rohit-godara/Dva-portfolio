@@ -1,14 +1,13 @@
 import React from 'react';
-import { LocationIcon, LinkIcon, GHIcon, LCIcon, LinkedInIcon, TableauIcon, StarIcon, ForkIcon, RepoIcon } from './Icons';
+import { LocationIcon, GHIcon, LinkedInIcon, StarIcon, ForkIcon, RepoIcon } from './Icons';
+import pfp from './assets/IMG_0070.jpg';
 
-const skills = ['Python','SQL (BigQuery)','Tableau','Power BI','Looker Studio','Pandas','NumPy','Excel','Statistical Analysis','EDA','React','Node.js'];
+const skills = ['Python', 'SQL', 'Tableau', 'Power BI', 'Excel', 'Pandas', 'Scikit-learn', 'Matplotlib', 'EDA', 'Statistical Analysis'];
 
 const links = [
-  { icon: <LinkIcon />, label: 'https://dikshantjangra.me', href: 'https://dikshantjangra.me' },
-  { icon: <LinkedInIcon />, label: 'LinkedIn', href: 'https://www.linkedin.com/in/dikshantjangra/' },
-  { icon: <GHIcon />, label: 'DikshantJangra', href: 'https://github.com/DikshantJangra' },
-  { icon: <TableauIcon />, label: 'Tableau Public', href: 'https://public.tableau.com/app/profile/dikshantjangra/vizzes' },
-  { icon: <LCIcon />, label: 'LeetCode', href: 'https://leetcode.com/u/DikshantJangra' },
+  { icon: <LinkedInIcon />, label: 'LinkedIn', href: 'https://www.linkedin.com/in/rohitgodara1/' },
+  { icon: <GHIcon />, label: 'rohit-godara', href: 'https://github.com/rohit-godara' },
+  { icon: <span style={{ fontSize: '14px' }}>✉</span>, label: 'rohit.kumar2024@nst.rishihood.edu.in', href: 'mailto:rohit.kumar2024@nst.rishihood.edu.in' },
 ];
 
 export default function Sidebar() {
@@ -17,18 +16,18 @@ export default function Sidebar() {
       <div className="avatar-container">
         <img
           className="avatar"
-          src="https://github.com/DikshantJangra.png"
-          alt="Dikshant Jangra"
+          src={pfp}
+          alt="Rohit Kumar"
         />
       </div>
-      <div className="name">Dikshant Jangra</div>
-      <div className="username">@DikshantJangra</div>
+      <div className="name">Rohit Kumar</div>
+      <div className="username">@rohit-godara</div>
       <p className="bio">
-        Data Visualization Analyst & Full-Stack Developer | Python, Tableau, SQL | Transforming complex data into actionable insights.
+        Data Visualization & Analytics enthusiast | Transforming raw data into actionable insights through storytelling. Specialized in Tableau, Python, and SQL.
       </p>
 
       <ul className="sidebar-links">
-        <li><LocationIcon /> New Delhi, Bharat</li>
+        <li><LocationIcon /> Hisar, India</li>
         {links.map((l, i) => (
           <li key={i}>
             {l.icon}
@@ -38,9 +37,9 @@ export default function Sidebar() {
       </ul>
 
       <div className="stats-row">
-        <StarIcon /> <strong>3</strong> stars &nbsp;·&nbsp;
-        <RepoIcon /> <strong>19</strong> repos &nbsp;·&nbsp;
-        <ForkIcon /> <strong>2</strong> forks
+        <StarIcon /> <strong>1</strong> star &nbsp;·&nbsp;
+        <RepoIcon /> <strong>8</strong> repos &nbsp;·&nbsp;
+        <ForkIcon /> <strong>0</strong> forks
       </div>
 
       <div className="skills-section">
