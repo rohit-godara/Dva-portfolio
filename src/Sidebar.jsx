@@ -38,8 +38,8 @@ export default function Sidebar() {
 
       <div className="stats-row">
         <StarIcon /> <strong>1</strong> star &nbsp;·&nbsp;
-        <RepoIcon /> <strong>8</strong> repos &nbsp;·&nbsp;
-        <ForkIcon /> <strong>0</strong> forks
+        <RepoIcon /> <strong>10</strong> repos &nbsp;·&nbsp;
+        <ForkIcon /> <strong>1</strong> forks
       </div>
 
       <div className="skills-section">

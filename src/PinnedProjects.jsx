@@ -11,7 +11,7 @@ const pins = [
     lang: 'Python', langColor: '#3572A5',
     stars: 0, forks: 0,
     demos: [
-      { label: 'GitHub', url: 'https://public.tableau.com/app/profile/rohit.kumar7387/viz/Air_Quality_Final_Workbook11/Dashboard6?publish=yes' },
+      { label: 'GitHub', url: 'https://github.com/3ncryptor/DVA_Capstone_2' },
     ],
   },
   {
@@ -41,7 +41,7 @@ const pins = [
     lang: 'Google Sheets', langColor: '#0F9D58',
     stars: 0,
     demos: [
-      { label: 'View Dashboard', url: 'https://docs.google.com/spreadsheets/d/1OnKfcSwHCBstFBXLfjOazdt8lVIazn-axE1gQH8vMg8/edit?gid=1556936259#gid=1556936259' },
+      { label: 'GitHub', url: 'https://github.com/shiavm006/DVA-Capstone' },
     ],
   },
 ];
